@@ -1,0 +1,94 @@
+:root {
+  /* --- MATHEMATICAL SPACING SCALE (4px base) --- */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* --- SEMANTIC COLOR HIERARCHY --- */
+  /* Backgrounds & Surfaces */
+  --color-bg-primary: #020617;
+  /* Slate 950 - Deep Space */
+  --color-bg-surface: #0f172a;
+  /* Slate 900 - Base Layer */
+  --color-bg-elevated: #1e293b;
+  /* Slate 800 - Component Layer */
+  --color-bg-overlay: rgba(2, 6, 23, 0.8);
+
+  /* Brand Colors */
+  --color-accent-primary: #6366f1;
+  /* Indigo 500 */
+  --color-accent-hover: #4f46e5;
+  /* Indigo 600 */
+  --color-accent-glow: rgba(99, 102, 241, 0.5);
+  --color-secondary: #0ea5e9;
+  /* Sky 500 */
+
+  /* Text Colors */
+  --color-text-primary: #f8fafc;
+  /* Slate 50 - High Emphasis */
+  --color-text-secondary: #cbd5e1;
+  /* Slate 300 - Medium Emphasis */
+  --color-text-muted: #64748b;
+  /* Slate 500 - Low Emphasis / Metadata */
+
+  /* Status Colors */
+  --color-success: #22c55e;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+
+  /* --- DEPTH & ELEVATION --- */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.2);
+
+  /* Glassmorphism Refined */
+  --glass-bg: rgba(30, 41, 59, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-blur: blur(12px);
+
+  /* --- TYPOGRAPHY SCALE --- */
+  --font-main: 'Inter', system-ui, sans-serif;
+  --font-title: 'Outfit', sans-serif;
+
+  --text-h1: clamp(2rem, 5vw, 2.5rem);
+  /* ~40px */
+  --text-h2: 1.75rem;
+  /* ~28px */
+  --text-h3: 1.25rem;
+  /* ~20px */
+  --text-body: 1rem;
+  /* ~16px */
+  --text-small: 0.875rem;
+  /* ~14px */
+  --text-micro: 0.75rem;
+  /* ~12px */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* --- BORDERS & RADII --- */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* --- TRANSITIONS --- */
+  --trans-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --trans-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --trans-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}

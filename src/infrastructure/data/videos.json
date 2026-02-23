@@ -1,0 +1,1002 @@
+[
+    {
+        "id": "s1",
+        "title": "Elden Ring: Shadow of the Erdtree",
+        "description": "A jornada épica continua na expansão oficial de Elden Ring. Enfrente novos desafios na Terra das Sombras.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2778580/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/9qM-MoLU2E8",
+        "duration": "03:15",
+        "category": "Steam",
+        "createdAt": "2024-03-10T10:00:00Z",
+        "metadata": {
+            "views": 15000000,
+            "likes": 850000,
+            "author": "Bandai Namco",
+            "tags": [
+                "Souls-like",
+                "RPG",
+                "Brasil"
+            ]
+        }
+    },
+    {
+        "id": "s2",
+        "title": "Cyberpunk 2077: Phantom Liberty",
+        "description": "Retorne a Night City no thriller de espionagem de Cyberpunk 2077. Novas armas e habilidades.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/Qk7p0n7gFQ0",
+        "duration": "02:45",
+        "category": "Steam",
+        "createdAt": "2024-03-11T12:00:00Z",
+        "metadata": {
+            "views": 12000000,
+            "likes": 650000,
+            "author": "CD PROJEKT RED",
+            "tags": [
+                "Cyberpunk",
+                "RPG",
+                "Análise"
+            ]
+        }
+    },
+    {
+        "id": "s3",
+        "title": "Counter-Strike 2",
+        "description": "A evolução do FPS tático. Novos efeitos de fumaça operantes e mapas remasterizados.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/edYCtaNueQY",
+        "duration": "01:20",
+        "category": "Steam",
+        "createdAt": "2024-03-12T14:00:00Z",
+        "metadata": {
+            "views": 25000000,
+            "likes": 1200000,
+            "author": "Valve",
+            "tags": [
+                "FPS",
+                "eSports",
+                "Brasil"
+            ]
+        }
+    },
+    {
+        "id": "s4",
+        "title": "Red Dead Redemption 2",
+        "description": "A épica saga de Arthur Morgan agora com fidelidade gráfica máxima no PC.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/eaW0tYpxyp0",
+        "duration": "01:00",
+        "category": "Steam",
+        "createdAt": "2024-02-10T10:00:00Z",
+        "metadata": {
+            "views": 18000000,
+            "likes": 950000,
+            "author": "Rockstar Games",
+            "tags": [
+                "Western",
+                "Open World",
+                "Steam"
+            ]
+        }
+    },
+    {
+        "id": "s5",
+        "title": "Baldur's Gate 3",
+        "description": "O RPG definitivo baseado em Dungeons & Dragons. Suas escolhas moldam o mundo.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/6W3dKjG8s4Q",
+        "duration": "02:10",
+        "category": "Steam",
+        "createdAt": "2024-03-01T11:00:00Z",
+        "metadata": {
+            "views": 8000000,
+            "likes": 400000,
+            "author": "Larian Studios",
+            "tags": [
+                "RPG",
+                "D&D",
+                "Guia"
+            ]
+        }
+    },
+    {
+        "id": "s6",
+        "title": "Hollow Knight",
+        "description": "Explore Hallownest e enfrente centenas de inimigos neste metroidvania clássico.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/UAO2urG23S4",
+        "duration": "01:45",
+        "category": "Steam",
+        "createdAt": "2024-03-02T15:00:00Z",
+        "metadata": {
+            "views": 5000000,
+            "likes": 300000,
+            "author": "Team Cherry",
+            "tags": [
+                "Metroidvania",
+                "Indie",
+                "Steam"
+            ]
+        }
+    },
+    {
+        "id": "s7",
+        "title": "Stardew Valley",
+        "description": "Fuja para o campo e construa sua própria fazenda neste RPG relaxante.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/0Yh5ZlJ1y0I",
+        "duration": "01:30",
+        "category": "Steam",
+        "createdAt": "2024-03-05T09:00:00Z",
+        "metadata": {
+            "views": 3000000,
+            "likes": 150000,
+            "author": "ConcernedApe",
+            "tags": [
+                "Indie",
+                "Lifestyle",
+                "Simulação"
+            ]
+        }
+    },
+    {
+        "id": "s8",
+        "title": "God of War Ragnarök PC",
+        "description": "Kratos e Atreus em busca de respostas enquanto o Ragnarök se aproxima.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/7pZ1Y8XzQ8k",
+        "duration": "02:00",
+        "category": "Steam",
+        "createdAt": "2024-03-12T10:00:00Z",
+        "metadata": {
+            "views": 10000000,
+            "likes": 500000,
+            "author": "PlayStation",
+            "tags": [
+                "Action",
+                "PC Master Race",
+                "Review"
+            ]
+        }
+    },
+    {
+        "id": "s9",
+        "title": "Left 4 Dead 2",
+        "description": "O apocalipse zumbi nunca foi tão divertido. Cooperativo intenso de 4 jogadores.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/8K0ZJ4XGmTQ",
+        "duration": "02:15",
+        "category": "Steam",
+        "createdAt": "2024-03-13T20:00:00Z",
+        "metadata": {
+            "views": 20000000,
+            "likes": 800000,
+            "author": "Valve",
+            "tags": [
+                "Zombies",
+                "Co-op",
+                "Steam"
+            ]
+        }
+    },
+    {
+        "id": "s10",
+        "title": "Terraria",
+        "description": "Explore, construa e lute no sandbox épico que cativou milhões.",
+        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+        "videoUrl": "https://www.youtube.com/embed/3K9wLx2Gv1Q",
+        "duration": "01:50",
+        "category": "Steam",
+        "createdAt": "2024-03-14T11:20:00Z",
+        "metadata": {
+            "views": 15000000,
+            "likes": 700000,
+            "author": "Re-Logic",
+            "tags": [
+                "Sandbox",
+                "Indie",
+                "Steam"
+            ]
+        }
+    },
+    {
+        "id": "e1",
+        "title": "Alan Wake 2",
+        "description": "Alan Wake está preso em uma prisão eterna. Uma nova jornada sombria começa no terror psicológico da Remedy.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Jp0cOe5nK3U",
+        "duration": "01:40",
+        "category": "Epic Store",
+        "createdAt": "2024-03-15T10:00:00Z",
+        "metadata": {
+            "views": 4000000,
+            "likes": 200000,
+            "author": "Remedy Entertainment",
+            "tags": [
+                "Horror",
+                "Mystery",
+                "Action"
+            ]
+        }
+    },
+    {
+        "id": "e2",
+        "title": "Fortnite Capítulo 5",
+        "description": "O mundo de Fortnite muda novamente. Explore a nova ilha e conheça as novidades cinematográficas.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/2XkP9nJd8bE",
+        "duration": "02:20",
+        "category": "Epic Store",
+        "createdAt": "2024-03-16T14:30:00Z",
+        "metadata": {
+            "views": 35000000,
+            "likes": 1500000,
+            "author": "Epic Games",
+            "tags": [
+                "Battle Royale",
+                "Fortnite",
+                "Loja"
+            ]
+        }
+    },
+    {
+        "id": "e3",
+        "title": "Rocket League",
+        "description": "Futebol com carros. Caótico, competitivo e viciante nos trailers oficiais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/VxYp8mKqL1U",
+        "duration": "01:15",
+        "category": "Epic Store",
+        "createdAt": "2024-03-17T18:00:00Z",
+        "metadata": {
+            "views": 12000000,
+            "likes": 500000,
+            "author": "Psyonix",
+            "tags": [
+                "Sports",
+                "Competitive",
+                "Epic"
+            ]
+        }
+    },
+    {
+        "id": "e4",
+        "title": "Sifu",
+        "description": "Mestre o Kung Fu em busca de vingança por sua família no trailer de lançamento.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1502472545825-0ad562bc13bd?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Kp1mX0bQ4sE",
+        "duration": "01:55",
+        "category": "Epic Store",
+        "createdAt": "2024-03-18T12:00:00Z",
+        "metadata": {
+            "views": 3000000,
+            "likes": 120000,
+            "author": "Sloclap",
+            "tags": [
+                "Action",
+                "Indie",
+                "Kung Fu"
+            ]
+        }
+    },
+    {
+        "id": "e5",
+        "title": "Total War Warhammer III",
+        "description": "O clímax da trilogia de estratégia de fantasia. Comande impérios massivos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Qw2Lk8pJ3sM",
+        "duration": "02:30",
+        "category": "Epic Store",
+        "createdAt": "2024-03-19T10:30:00Z",
+        "metadata": {
+            "views": 5000000,
+            "likes": 250000,
+            "author": "Creative Assembly",
+            "tags": [
+                "Strategy",
+                "Fantasy",
+                "Epic"
+            ]
+        }
+    },
+    {
+        "id": "e6",
+        "title": "Chivalry 2",
+        "description": "Sinta o peso das espadas no campo de batalha medieval definitivo.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Zp9kLm2Xq8R",
+        "duration": "01:40",
+        "category": "Epic Store",
+        "createdAt": "2024-03-20T21:00:00Z",
+        "metadata": {
+            "views": 2500000,
+            "likes": 90000,
+            "author": "Torn Banner Studios",
+            "tags": [
+                "Medieval",
+                "Multiplayer",
+                "Epic"
+            ]
+        }
+    },
+    {
+        "id": "e7",
+        "title": "Dead Island 2",
+        "description": "Zumbis em HELL-A. Brutalidade cinematográfica e muito gore no trailer.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1632516643720-e7f5d304f56f?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Lp2mQ9kX4dT",
+        "duration": "03:00",
+        "category": "Epic Store",
+        "createdAt": "2024-03-21T15:00:00Z",
+        "metadata": {
+            "views": 6000000,
+            "likes": 300000,
+            "author": "Deep Silver",
+            "tags": [
+                "Zombies",
+                "Gore",
+                "Epic Store"
+            ]
+        }
+    },
+    {
+        "id": "e8",
+        "title": "Hitman 3",
+        "description": "O Agente 47 retorna para os contratos mais perigosos de sua vida no trailer de abertura.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Md8kP2qL7sA",
+        "duration": "01:50",
+        "category": "Epic Store",
+        "createdAt": "2024-03-22T10:00:00Z",
+        "metadata": {
+            "views": 2000000,
+            "likes": 80000,
+            "author": "IO Interactive",
+            "tags": [
+                "Stealth",
+                "Action",
+                "Epic"
+            ]
+        }
+    },
+    {
+        "id": "e9",
+        "title": "Kena Bridge of Spirits",
+        "description": "Recupere o equilíbrio em um mundo deslumbrante habitado por espíritos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Xp3mQ2kL9sD",
+        "duration": "02:15",
+        "category": "Epic Store",
+        "createdAt": "2024-03-23T14:45:00Z",
+        "metadata": {
+            "views": 4500000,
+            "likes": 180000,
+            "author": "Ember Lab",
+            "tags": [
+                "Indie",
+                "Fantasy",
+                "Epic"
+            ]
+        }
+    },
+    {
+        "id": "e10",
+        "title": "Hades",
+        "description": "Lute para escapar do submundo neste roguelike aclamado pela crítica.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Wd2kLm9Qp4X",
+        "duration": "01:35",
+        "category": "Epic Store",
+        "createdAt": "2024-03-24T12:00:00Z",
+        "metadata": {
+            "views": 7000000,
+            "likes": 350000,
+            "author": "Supergiant Games",
+            "tags": [
+                "Roguelike",
+                "Indie",
+                "Epic"
+            ]
+        }
+    },
+    {
+        "id": "n1",
+        "title": "Stranger Things S5: Trailer Reação BR",
+        "description": "Nervos à flor da pele com o novo trailer da temporada final.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "duration": "05:30",
+        "category": "Netflix",
+        "createdAt": "2024-03-01T20:00:00Z",
+        "metadata": {
+            "views": 800000,
+            "likes": 150000,
+            "author": "Choquei",
+            "tags": [
+                "Série",
+                "Reação",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n2",
+        "title": "The Witcher: O Destino de Geralt BR",
+        "description": "Recapitulação total das temporadas passadas para fãs brasileiros.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+        "duration": "12:45",
+        "category": "Netflix",
+        "createdAt": "2024-03-02T10:00:00Z",
+        "metadata": {
+            "views": 320000,
+            "likes": 65000,
+            "author": "Omelete",
+            "tags": [
+                "Fantasia",
+                "Série",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n3",
+        "title": "Round 6: O Jogo Continua BR",
+        "description": "Tudo sobre as novas regras da segunda temporada. Preparado?",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+        "duration": "08:15",
+        "category": "Netflix",
+        "createdAt": "2024-03-03T14:30:00Z",
+        "metadata": {
+            "views": 950000,
+            "likes": 180000,
+            "author": "Netflix Brasil",
+            "tags": [
+                "Drama",
+                "Survival",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n4",
+        "title": "Arcane: A Arte por trás da Voz BR",
+        "description": "Entrevista com os dubladores brasileiros do fenômeno Arcane.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+        "duration": "15:20",
+        "category": "Netflix",
+        "createdAt": "2024-03-04T18:00:00Z",
+        "metadata": {
+            "views": 150000,
+            "likes": 28000,
+            "author": "Riot Games BR",
+            "tags": [
+                "Animação",
+                "Dublagem",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n5",
+        "title": "3%: Retrospectiva da Primeira Original BR",
+        "description": "Como 3% mudou a cara das produções brasileiras na Netflix.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+        "duration": "20:00",
+        "category": "Netflix",
+        "createdAt": "2024-03-05T09:30:00Z",
+        "metadata": {
+            "views": 85000,
+            "likes": 14000,
+            "author": "Série BR",
+            "tags": [
+                "Nacional",
+                "Sci-Fi",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n6",
+        "title": "Cobra Kai: A Luta Final BR",
+        "description": "Teorias e spoilers para o encerramento da saga dos dojos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+        "duration": "10:50",
+        "category": "Netflix",
+        "createdAt": "2024-03-06T12:00:00Z",
+        "metadata": {
+            "views": 210000,
+            "likes": 38000,
+            "author": "Karate BR",
+            "tags": [
+                "Action",
+                "Martial Arts",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n7",
+        "title": "Black Mirror: Novas Tecnologias BR",
+        "description": "Análise dos episódios focados na nossa realidade atual brasileira.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+        "duration": "18:20",
+        "category": "Netflix",
+        "createdAt": "2024-03-07T15:30:00Z",
+        "metadata": {
+            "views": 180000,
+            "likes": 32000,
+            "author": "Tech Mind",
+            "tags": [
+                "Sci-Fi",
+                "Contemporâneo",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n8",
+        "title": "One Piece: A Aventura Live-Action BR",
+        "description": "Opinando sobre a fidelidade e o sucesso mundial da série da Netflix.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubmarineKittens.mp4",
+        "duration": "14:50",
+        "category": "Netflix",
+        "createdAt": "2024-03-08T10:00:00Z",
+        "metadata": {
+            "views": 450000,
+            "likes": 88000,
+            "author": "Ei Nerd",
+            "tags": [
+                "Anime",
+                "Adventure",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n9",
+        "title": "The Crown: O Fim de uma Era BR",
+        "description": "O guia completo da última temporada da monarquia britânica.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+        "duration": "22:15",
+        "category": "Netflix",
+        "createdAt": "2024-03-09T14:45:00Z",
+        "metadata": {
+            "views": 65000,
+            "likes": 12000,
+            "author": "História BR",
+            "tags": [
+                "Drama",
+                "História",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "n10",
+        "title": "Elite: Novos Estudantes BR",
+        "description": "Quem são os novos rostos no drama espanhol de maior sucesso no Brasil.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+        "duration": "09:30",
+        "category": "Netflix",
+        "createdAt": "2024-03-10T11:00:00Z",
+        "metadata": {
+            "views": 150000,
+            "likes": 25000,
+            "author": "Gossip BR",
+            "tags": [
+                "Teens",
+                "Drama",
+                "Netflix"
+            ]
+        }
+    },
+    {
+        "id": "p1",
+        "title": "Genshin Impact Natlan",
+        "description": "Descubra Natlan, a nação do Fogo em Teyvat, no trailer oficial cinematográfico.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/9LmP2qX4kDs",
+        "duration": "04:00",
+        "category": "Play Store",
+        "createdAt": "2024-03-01T10:00:00Z",
+        "metadata": {
+            "views": 15000000,
+            "likes": 900000,
+            "author": "HoYoverse",
+            "tags": [
+                "Mobile",
+                "Gacha",
+                "Action"
+            ]
+        }
+    },
+    {
+        "id": "p2",
+        "title": "Free Fire Final Mundial",
+        "description": "Os melhores lances e a emoção da final mundial de Free Fire no trailer de highlights.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Jk2Lm9Xp4Qs",
+        "duration": "08:00",
+        "category": "Play Store",
+        "createdAt": "2024-03-02T14:30:00Z",
+        "metadata": {
+            "views": 25000000,
+            "likes": 1500000,
+            "author": "Garena",
+            "tags": [
+                "Battle Royale",
+                "Mobile",
+                "Brasil"
+            ]
+        }
+    },
+    {
+        "id": "p3",
+        "title": "Wild Rift",
+        "description": "LoL no celular com tudo que você conhece e ama no trailer cinematográfico oficial.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Lp9Qk2Xm4Ds",
+        "duration": "02:40",
+        "category": "Play Store",
+        "createdAt": "2024-03-03T18:00:00Z",
+        "metadata": {
+            "views": 10000000,
+            "likes": 400000,
+            "author": "Riot Games",
+            "tags": [
+                "MOBA",
+                "Mobile",
+                "Guia"
+            ]
+        }
+    },
+    {
+        "id": "p4",
+        "title": "Clash Royale",
+        "description": "Conheça o novo sistema de evoluções e estratégias meta no trailer oficial.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Qp2Lm9Xk4Ds",
+        "duration": "02:15",
+        "category": "Play Store",
+        "createdAt": "2024-03-04T12:00:00Z",
+        "metadata": {
+            "views": 5000000,
+            "likes": 200000,
+            "author": "Supercell",
+            "tags": [
+                "Strategy",
+                "Cards",
+                "Play Store"
+            ]
+        }
+    },
+    {
+        "id": "p5",
+        "title": "Call of Duty Mobile",
+        "description": "A experiência COD completa na palma da sua mão no trailer mobile oficial.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Xp4Lm9Qk2Ds",
+        "duration": "01:50",
+        "category": "Play Store",
+        "createdAt": "2024-03-05T10:30:00Z",
+        "metadata": {
+            "views": 8000000,
+            "likes": 350000,
+            "author": "Activision",
+            "tags": [
+                "FPS",
+                "Shooter",
+                "Action"
+            ]
+        }
+    },
+    {
+        "id": "p6",
+        "title": "Roblox",
+        "description": "Infinitas possibilidades e mundos para você explorar no trailer de experiências.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Kp9Lm2Xq4Ds",
+        "duration": "01:30",
+        "category": "Play Store",
+        "createdAt": "2024-03-06T21:00:00Z",
+        "metadata": {
+            "views": 12000000,
+            "likes": 600000,
+            "author": "Roblox",
+            "tags": [
+                "Sandbox",
+                "Indie",
+                "Social"
+            ]
+        }
+    },
+    {
+        "id": "p7",
+        "title": "Among Us",
+        "description": "Descubra quem é o impostor nos novos mapas espaciais no trailer oficial oficial.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Mp2Lk9Xq4Ds",
+        "duration": "01:10",
+        "category": "Play Store",
+        "createdAt": "2024-03-07T15:00:00Z",
+        "metadata": {
+            "views": 15000000,
+            "likes": 800000,
+            "author": "Innersloth",
+            "tags": [
+                "Indie",
+                "Social",
+                "Play Store"
+            ]
+        }
+    },
+    {
+        "id": "p8",
+        "title": "PUBG Mobile",
+        "description": "O clássico battle royale agora otimizado para mobile no trailer de ação.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Dp9Lm2Xq4Ks",
+        "duration": "02:20",
+        "category": "Play Store",
+        "createdAt": "2024-03-08T10:00:00Z",
+        "metadata": {
+            "views": 20000000,
+            "likes": 1000000,
+            "author": "Krafton",
+            "tags": [
+                "Battle Royale",
+                "Action",
+                "Mobile"
+            ]
+        }
+    },
+    {
+        "id": "p9",
+        "title": "Mobile Legends",
+        "description": "Domine o campo de batalha com heróis únicos e poderosos no trailer oficial.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Sp2Lm9Xq4Ds",
+        "duration": "01:55",
+        "category": "Play Store",
+        "createdAt": "2024-03-09T14:45:00Z",
+        "metadata": {
+            "views": 5000000,
+            "likes": 250000,
+            "author": "Moonton",
+            "tags": [
+                "MOBA",
+                "Mobile",
+                "Action"
+            ]
+        }
+    },
+    {
+        "id": "p10",
+        "title": "Minecraft Pocket Edition",
+        "description": "Crie, construa e explore o mundo de Minecraft no celular no trailer de mundos infinitos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://www.youtube.com/embed/Yp9Lm2Xq4Ds",
+        "duration": "02:10",
+        "category": "Play Store",
+        "createdAt": "2024-03-10T12:00:00Z",
+        "metadata": {
+            "views": 40000000,
+            "likes": 2000000,
+            "author": "Mojang",
+            "tags": [
+                "Sandbox",
+                "Survival",
+                "Mobile"
+            ]
+        }
+    },
+    {
+        "id": "d1",
+        "title": "Design System BR: Do Zero ao Figma",
+        "description": "Como criar uma biblioteca de componentes escalável e moderna.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "duration": "45:00",
+        "category": "Design",
+        "createdAt": "2024-03-01T10:00:00Z",
+        "metadata": {
+            "views": 25000,
+            "likes": 5000,
+            "author": "Chief of Design",
+            "tags": [
+                "Figma",
+                "UI",
+                "Processo"
+            ]
+        }
+    },
+    {
+        "id": "d2",
+        "title": "Logo Design: Marca Brasileira de Café",
+        "description": "Processo criativo completo, desde o briefing até a apresentação final.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+        "duration": "18:30",
+        "category": "Design",
+        "createdAt": "2024-03-02T14:30:00Z",
+        "metadata": {
+            "views": 15000,
+            "likes": 3200,
+            "author": "Marcelo Kimura",
+            "tags": [
+                "Branding",
+                "Logo",
+                "Design"
+            ]
+        }
+    },
+    {
+        "id": "d3",
+        "title": "UX Research: Métodos em Apps BR",
+        "description": "Como entender as necessidades do usuário brasileiro em produtos digitais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+        "duration": "24:15",
+        "category": "Design",
+        "createdAt": "2024-03-03T18:00:00Z",
+        "metadata": {
+            "views": 12000,
+            "likes": 2800,
+            "author": "Design Team",
+            "tags": [
+                "UX",
+                "Research",
+                "Produto"
+            ]
+        }
+    },
+    {
+        "id": "d4",
+        "title": "Tipografia: Escolhendo Fontes BR",
+        "description": "Guia prático para legibilidade e personalidade em layouts brasileiros.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+        "duration": "14:50",
+        "category": "Design",
+        "createdAt": "2024-03-04T12:00:00Z",
+        "metadata": {
+            "views": 18000,
+            "likes": 4100,
+            "author": "Tipocracia",
+            "tags": [
+                "Typo",
+                "Layout",
+                "Design"
+            ]
+        }
+    },
+    {
+        "id": "d5",
+        "title": "Animação 2D: Motion Design Brasil",
+        "description": "Criando micro-interações incríveis para vídeos e interfaces.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+        "duration": "32:00",
+        "category": "Design",
+        "createdAt": "2024-03-05T10:30:00Z",
+        "metadata": {
+            "views": 22000,
+            "likes": 5600,
+            "author": "Motion Master",
+            "tags": [
+                "Motion",
+                "After Effects",
+                "2D"
+            ]
+        }
+    },
+    {
+        "id": "d6",
+        "title": "Design Editorial: Revistas Brasileiras",
+        "description": "Explorando a herança visual do design impresso nacional.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+        "duration": "28:10",
+        "category": "Design",
+        "createdAt": "2024-03-06T21:00:00Z",
+        "metadata": {
+            "views": 9000,
+            "likes": 1800,
+            "author": "História Visual",
+            "tags": [
+                "Editorial",
+                "Print",
+                "Cultura"
+            ]
+        }
+    },
+    {
+        "id": "d7",
+        "title": "Fotografia Noturna: Guia Brasil",
+        "description": "Técnicas avançadas para capturar São Paulo à noite com DSLR e Mobile.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+        "duration": "14:40",
+        "category": "Design",
+        "createdAt": "2024-03-07T15:00:00Z",
+        "metadata": {
+            "views": 32000,
+            "likes": 7500,
+            "author": "Foto BR",
+            "tags": [
+                "Foto",
+                "Cidades",
+                "Night"
+            ]
+        }
+    },
+    {
+        "id": "d8",
+        "title": "Arquitetura Minimalista Brasileira",
+        "description": "O legado de Niemeyer e a modernidade nos espaços residenciais atuais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubmarineKittens.mp4",
+        "duration": "22:15",
+        "category": "Design",
+        "createdAt": "2024-03-08T10:00:00Z",
+        "metadata": {
+            "views": 45000,
+            "likes": 9200,
+            "author": "Minimalismo",
+            "tags": [
+                "Arch",
+                "Design",
+                "Brasil"
+            ]
+        }
+    },
+    {
+        "id": "d9",
+        "title": "Design de Produto: Startups BR",
+        "description": "Como o design impulsionou o crescimento de gigantes do mercado nacional.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+        "duration": "19:30",
+        "category": "Design",
+        "createdAt": "2024-03-09T14:45:00Z",
+        "metadata": {
+            "views": 18000,
+            "likes": 3800,
+            "author": "Product Design BR",
+            "tags": [
+                "Business",
+                "Product",
+                "Design"
+            ]
+        }
+    },
+    {
+        "id": "d10",
+        "title": "3D Modeling: Personagens BR",
+        "description": "Modelagem avançada no Blender com workflow focado em renderização realista.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=800&q=80",
+        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+        "duration": "55:00",
+        "category": "Design",
+        "createdAt": "2024-03-10T12:00:00Z",
+        "metadata": {
+            "views": 28000,
+            "likes": 6500,
+            "author": "3D Brasil",
+            "tags": [
+                "3D",
+                "Blender",
+                "Art"
+            ]
+        }
+    }
+]
