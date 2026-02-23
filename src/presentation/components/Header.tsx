@@ -1,5 +1,4 @@
-import { useState, useLayoutEffect, useRef } from 'react';
-import { gsap } from 'gsap';
+import { useState, useEffect } from 'react';
 import '../styles/global.css';
 
 interface HeaderProps {
@@ -10,41 +9,10 @@ interface HeaderProps {
 const Header = ({ currentPath, onNavigate }: HeaderProps) => {
     const [isDropdownOpen, setIsDropdownOpen] = useState(false);
     const [currentTime, setCurrentTime] = useState(new Date());
-    const headerRef = useRef<HTMLDivElement>(null);
 
-    useLayoutEffect(() => {
+    useEffect(() => {
         const timer = setInterval(() => setCurrentTime(new Date()), 1000);
-
-        const ctx = gsap.context(() => {
-            gsap.from('.header-content', {
-                y: -30,
-                opacity: 0,
-                duration: 1,
-                ease: 'power3.out',
-            });
-
-            gsap.from('.nav-item', {
-                opacity: 0,
-                y: 10,
-                duration: 0.8,
-                stagger: 0.1,
-                ease: 'power2.out',
-                delay: 0.3
-            });
-
-            gsap.from('.logo', {
-                opacity: 0,
-                x: -20,
-                duration: 0.8,
-                ease: 'power3.out',
-                delay: 0.2
-            });
-        }, headerRef);
-
-        return () => {
-            clearInterval(timer);
-            ctx.revert();
-        };
+        return () => clearInterval(timer);
     }, []);
 
     const formatTime = (date: Date) => {
@@ -52,7 +20,7 @@ const Header = ({ currentPath, onNavigate }: HeaderProps) => {
     };
 
     return (
-        <header className="header-container" ref={headerRef}>
+        <header className="header-container">
             <div className="header-content glass-card">
                 <div className="logo" onClick={() => onNavigate('explorar')}>
                     <span className="logo-text">SVALT</span>
@@ -130,6 +98,7 @@ const Header = ({ currentPath, onNavigate }: HeaderProps) => {
           padding: var(--space-4) var(--space-8);
           display: flex;
           justify-content: center;
+          background: radial-gradient(circle at 50% -20%, var(--color-bg-elevated), var(--color-bg-primary));
         }
         .header-content {
           width: 100%;
@@ -141,7 +110,11 @@ const Header = ({ currentPath, onNavigate }: HeaderProps) => {
           padding: 0 var(--space-6);
           border-radius: var(--radius-lg);
           box-shadow: var(--shadow-lg);
+          background: radial-gradient(circle at 50% -20%, var(--color-bg-elevated), var(--color-bg-primary));
+          border: 1px solid var(--glass-border);
           backdrop-filter: var(--glass-blur);
+          -webkit-backdrop-filter: var(--glass-blur);
+          opacity: 1;
         }
         
         .logo {
@@ -181,7 +154,7 @@ const Header = ({ currentPath, onNavigate }: HeaderProps) => {
         }
         .nav-item {
           position: relative;
-          color: rgba(255, 255, 255, 0.6);
+          color: var(--color-text-secondary);
           font-size: var(--text-small);
           font-weight: 600;
           height: 36px;
@@ -194,11 +167,11 @@ const Header = ({ currentPath, onNavigate }: HeaderProps) => {
           align-items: center;
         }
         .nav-item:hover {
-          color: white;
+          color: var(--color-text-primary);
           background: rgba(255,255,255,0.05);
         }
         .nav-item.active {
-          color: white;
+          color: var(--color-text-primary);
           background: var(--color-accent-primary);
           box-shadow: 0 4px 15px var(--color-accent-glow);
         }
