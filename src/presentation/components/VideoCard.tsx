@@ -1,28 +1,59 @@
-import React from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import type { Video } from '../../domain/entities/Video';
 import '../styles/global.css';
 
 interface VideoCardProps {
     video: Video;
     onClick: (video: Video) => void;
+    /** Se definido, substitui a tag de duração no canto superior direito (ex.: "Vídeo 00"). */
+    mediaCornerLabel?: string;
 }
 
-const VideoCard: React.FC<VideoCardProps> = ({ video, onClick }) => {
+/** Placeholder estável se a capa externa falhar (Unsplash/CDN, rede, referrer). */
+function fallbackThumbnailUrl(videoId: string): string {
+    return `https://picsum.photos/seed/svalt-${encodeURIComponent(videoId)}/800/450`;
+}
+
+const VideoCard: React.FC<VideoCardProps> = ({ video, onClick, mediaCornerLabel }) => {
+    const [thumbSrc, setThumbSrc] = useState(video.thumbnailUrl);
+    useEffect(() => {
+        setThumbSrc(video.thumbnailUrl);
+    }, [video.thumbnailUrl, video.id]);
+
+    const handleThumbError = useCallback(() => {
+        setThumbSrc((prev) => {
+            const fb = fallbackThumbnailUrl(video.id);
+            return prev === fb ? prev : fb;
+        });
+    }, [video.id]);
+
     return (
         <div className="video-card-container animate-fade-in" onClick={() => onClick(video)}>
             <div className="card-media">
-                <img src={video.thumbnailUrl} alt={video.title} className="thumbnail" loading="lazy" />
+                <img
+                    src={thumbSrc}
+                    alt={video.title}
+                    className="thumbnail"
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    decoding="async"
+                    onError={handleThumbError}
+                />
                 <div className="overlay">
                     <div className="play-button">
                         <span className="play-icon">▶</span>
                     </div>
                 </div>
-                <span className="duration-tag">{video.duration}</span>
+                {mediaCornerLabel ? (
+                    <span className="media-corner-tag">{mediaCornerLabel}</span>
+                ) : (
+                    <span className="duration-tag">{video.duration}</span>
+                )}
             </div>
 
             <div className="card-content">
                 <div className="card-header">
-                    <span className={`platform-badge ${video.category.toLowerCase().replace(' ', '-')}`}>
+                    <span className="platform-badge platform-badge--course">
                         {video.category}
                     </span>
                 </div>
@@ -62,6 +93,12 @@ const VideoCard: React.FC<VideoCardProps> = ({ video, onClick }) => {
           position: relative;
           aspect-ratio: 16/9;
           overflow: hidden;
+          background: linear-gradient(
+            145deg,
+            var(--color-bg-elevated) 0%,
+            rgba(99, 102, 241, 0.25) 45%,
+            var(--color-bg-surface) 100%
+          );
         }
         
         .thumbnail {
@@ -125,6 +162,21 @@ const VideoCard: React.FC<VideoCardProps> = ({ video, onClick }) => {
           font-weight: var(--weight-bold);
           color: white;
         }
+        .media-corner-tag {
+          position: absolute;
+          top: var(--space-2);
+          right: var(--space-2);
+          background: rgba(0, 0, 0, 0.75);
+          backdrop-filter: blur(4px);
+          padding: var(--space-1) var(--space-2);
+          border-radius: var(--radius-xs);
+          font-size: var(--text-micro);
+          font-weight: var(--weight-bold);
+          color: white;
+          line-height: 1.2;
+          text-align: center;
+          min-width: 52px;
+        }
 
         .card-content {
           padding: var(--space-5);
@@ -146,11 +198,17 @@ const VideoCard: React.FC<VideoCardProps> = ({ video, onClick }) => {
           border: 1px solid currentColor;
         }
         
-        .platform-badge.steam { color: #1b2838; background: #66c0f4; border: none; }
-        .platform-badge.epic-store { color: white; background: #2a2a2a; border: none; }
-        .platform-badge.netflix { color: white; background: #e50914; border: none; }
-        .platform-badge.play-store { color: #34a853; background: rgba(52, 168, 83, 0.1); }
-        .platform-badge.design { color: #f43f5e; background: rgba(244, 63, 94, 0.1); }
+        .platform-badge--course {
+          color: var(--color-accent-primary);
+          background: rgba(99, 102, 241, 0.12);
+          border-color: rgba(99, 102, 241, 0.45);
+          text-transform: none;
+          font-weight: var(--weight-semibold);
+          letter-spacing: 0.02em;
+          max-width: 100%;
+          white-space: normal;
+          line-height: 1.25;
+        }
 
         .video-title {
           font-size: var(--text-body);

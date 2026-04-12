@@ -1,0 +1,21 @@
+{
+  "lessons": [
+    {
+      "id": "crim-aula-00",
+      "title": "Aula 00 — Noções introdutórias",
+      "description": "Conceito, objeto, método e histórico da criminologia (aula demonstrativa).",
+      "category": "Criminologia",
+      "videoPath": "/aulas/Criminologia/aula-00.mp4",
+      "pdfPath": "/aulas/Criminologia/aula-00.pdf",
+      "pdfSimplificadoPath": "/aulas/Criminologia/aula-00-simplificado.pdf",
+      "pdfMarcacaoPath": "/aulas/Criminologia/aula-00-marcacao.pdf",
+      "thumbnailPath": "/aulas/Criminologia/aula-00.jpg",
+      "duration": "42:18",
+      "createdAt": "2024-03-10T10:00:00Z",
+      "author": "Prof. Antônio Celso",
+      "views": 1200,
+      "likes": 48,
+      "tags": ["Pré-Edital", "Criminologia"]
+    }
+  ]
+}

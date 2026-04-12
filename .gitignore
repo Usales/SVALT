@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Vídeos locais (pastas Estratégia): arquivos >100 MB bloqueiam push no GitHub — mantenha na máquina ou use Git LFS/CDN.
+public/Polícia Penal-DF Criminologia Vídeos/

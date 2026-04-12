@@ -1,1001 +1,1006 @@
 [
     {
         "id": "s1",
-        "title": "Elden Ring: Shadow of the Erdtree",
-        "description": "A jornada épica continua na expansão oficial de Elden Ring. Enfrente novos desafios na Terra das Sombras.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2778580/header.jpg",
+        "title": "Criminologia — Aula 01: revisão estratégica",
+        "description": "Fundamentos da criminologia, escolas e política criminal — revisão objetiva para concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/9qM-MoLU2E8",
         "duration": "03:15",
-        "category": "Steam",
+        "category": "Criminologia",
         "createdAt": "2024-03-10T10:00:00Z",
         "metadata": {
-            "views": 15000000,
-            "likes": 850000,
-            "author": "Bandai Namco",
+            "views": 2800,
+            "likes": 70,
+            "author": "Prof. Antônio Celso",
             "tags": [
-                "Souls-like",
-                "RPG",
-                "Brasil"
+                "Teoria",
+                "Revisão",
+                "Concurso"
             ]
-        }
+        },
+        "downloadLessonUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "pdfSimplificadoUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "pdfMarcacaoUrl": "https://www.africau.edu/images/default/sample.pdf"
     },
     {
         "id": "s2",
-        "title": "Cyberpunk 2077: Phantom Liberty",
-        "description": "Retorne a Night City no thriller de espionagem de Cyberpunk 2077. Novas armas e habilidades.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/header.jpg",
+        "title": "Direito Administrativo — Aula 02: revisão estratégica",
+        "description": "Atos administrativos, poderes da Administração e organização administrativa.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Qk7p0n7gFQ0",
         "duration": "02:45",
-        "category": "Steam",
+        "category": "Direito Administrativo",
         "createdAt": "2024-03-11T12:00:00Z",
         "metadata": {
-            "views": 12000000,
-            "likes": 650000,
-            "author": "CD PROJEKT RED",
+            "views": 2973,
+            "likes": 74,
+            "author": "Prof. Antonio Daud",
             "tags": [
-                "Cyberpunk",
-                "RPG",
-                "Análise"
+                "Administração pública",
+                "Lei seca",
+                "Revisão"
             ]
-        }
+        },
+        "pdfSimplificadoUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+        "pdfMarcacaoUrl": "https://www.africau.edu/images/default/sample.pdf"
     },
     {
         "id": "s3",
-        "title": "Counter-Strike 2",
-        "description": "A evolução do FPS tático. Novos efeitos de fumaça operantes e mapas remasterizados.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+        "title": "Direito Constitucional — Aula 03: revisão estratégica",
+        "description": "Direitos fundamentais, organização do Estado e controle de constitucionalidade.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/edYCtaNueQY",
         "duration": "01:20",
-        "category": "Steam",
+        "category": "Direito Constitucional",
         "createdAt": "2024-03-12T14:00:00Z",
         "metadata": {
-            "views": 25000000,
-            "likes": 1200000,
-            "author": "Valve",
+            "views": 3146,
+            "likes": 78,
+            "author": "Prof. Ricardo Torques",
             "tags": [
-                "FPS",
-                "eSports",
-                "Brasil"
+                "CF/88",
+                "Direitos fundamentais",
+                "Revisão"
             ]
         }
     },
     {
         "id": "s4",
-        "title": "Red Dead Redemption 2",
-        "description": "A épica saga de Arthur Morgan agora com fidelidade gráfica máxima no PC.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg",
+        "title": "Direito Penal — Aula 04: revisão estratégica",
+        "description": "Teoria do crime, penas e parte especial com foco em bancas policiais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/eaW0tYpxyp0",
         "duration": "01:00",
-        "category": "Steam",
+        "category": "Direito Penal",
         "createdAt": "2024-02-10T10:00:00Z",
         "metadata": {
-            "views": 18000000,
-            "likes": 950000,
-            "author": "Rockstar Games",
+            "views": 3319,
+            "likes": 82,
+            "author": "Prof. Renato Brasileiro",
             "tags": [
-                "Western",
-                "Open World",
-                "Steam"
+                "CP",
+                "Teoria do delito",
+                "Questões"
             ]
         }
     },
     {
         "id": "s5",
-        "title": "Baldur's Gate 3",
-        "description": "O RPG definitivo baseado em Dungeons & Dragons. Suas escolhas moldam o mundo.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
+        "title": "Direitos Humanos — Aula 05: revisão estratégica",
+        "description": "Sistemas global e regional de proteção e mecanismos na Constituição Federal.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/6W3dKjG8s4Q",
         "duration": "02:10",
-        "category": "Steam",
+        "category": "Direitos Humanos",
         "createdAt": "2024-03-01T11:00:00Z",
         "metadata": {
-            "views": 8000000,
-            "likes": 400000,
-            "author": "Larian Studios",
+            "views": 3492,
+            "likes": 87,
+            "author": "Prof. Mariana Chamon",
             "tags": [
-                "RPG",
-                "D&D",
-                "Guia"
+                "Tratados",
+                "ONU",
+                "OEA"
             ]
         }
     },
     {
         "id": "s6",
-        "title": "Hollow Knight",
-        "description": "Explore Hallownest e enfrente centenas de inimigos neste metroidvania clássico.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/header.jpg",
+        "title": "Informática — Aula 06: revisão estratégica",
+        "description": "Internet, segurança da informação, hardware e software para concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/UAO2urG23S4",
         "duration": "01:45",
-        "category": "Steam",
+        "category": "Informática",
         "createdAt": "2024-03-02T15:00:00Z",
         "metadata": {
-            "views": 5000000,
-            "likes": 300000,
-            "author": "Team Cherry",
+            "views": 3665,
+            "likes": 91,
+            "author": "Prof. Diego Carvalho",
             "tags": [
-                "Metroidvania",
-                "Indie",
-                "Steam"
+                "TI",
+                "Noções",
+                "Prática"
             ]
         }
     },
     {
         "id": "s7",
-        "title": "Stardew Valley",
-        "description": "Fuja para o campo e construa sua própria fazenda neste RPG relaxante.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
+        "title": "Legislação Aplicada aos Servidores (item 3) — Aula 07: revisão estratégica",
+        "description": "Regime jurídico dos servidores, deveres, direitos e responsabilidades.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/0Yh5ZlJ1y0I",
         "duration": "01:30",
-        "category": "Steam",
+        "category": "Legislação Aplicada aos Servidores (item 3)",
         "createdAt": "2024-03-05T09:00:00Z",
         "metadata": {
-            "views": 3000000,
-            "likes": 150000,
-            "author": "ConcernedApe",
+            "views": 3838,
+            "likes": 95,
+            "author": "Equipe Legislação",
             "tags": [
-                "Indie",
-                "Lifestyle",
-                "Simulação"
+                "Servidor público",
+                "Lei seca",
+                "DF"
             ]
         }
     },
     {
         "id": "s8",
-        "title": "God of War Ragnarök PC",
-        "description": "Kratos e Atreus em busca de respostas enquanto o Ragnarök se aproxima.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg",
+        "title": "Legislação Especial — Aula 08: revisão estratégica",
+        "description": "Leis especiais mais cobradas em editais de segurança e polícia.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/7pZ1Y8XzQ8k",
         "duration": "02:00",
-        "category": "Steam",
+        "category": "Legislação Especial",
         "createdAt": "2024-03-12T10:00:00Z",
         "metadata": {
-            "views": 10000000,
-            "likes": 500000,
-            "author": "PlayStation",
+            "views": 4011,
+            "likes": 100,
+            "author": "Equipe Legislação",
             "tags": [
-                "Action",
-                "PC Master Race",
-                "Review"
+                "Lei seca",
+                "Edital",
+                "Questões"
             ]
         }
     },
     {
         "id": "s9",
-        "title": "Left 4 Dead 2",
-        "description": "O apocalipse zumbi nunca foi tão divertido. Cooperativo intenso de 4 jogadores.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/header.jpg",
+        "title": "Lei Orgânica do Distrito Federal — Aula 09: revisão estratégica",
+        "description": "Estrutura do DF, competências e dispositivos essenciais da LODF.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497636576438-8fa13b0e9587?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/8K0ZJ4XGmTQ",
         "duration": "02:15",
-        "category": "Steam",
+        "category": "Lei Orgânica do Distrito Federal",
         "createdAt": "2024-03-13T20:00:00Z",
         "metadata": {
-            "views": 20000000,
-            "likes": 800000,
-            "author": "Valve",
+            "views": 4184,
+            "likes": 104,
+            "author": "Prof. Carlos Mendonça",
             "tags": [
-                "Zombies",
-                "Co-op",
-                "Steam"
+                "LODF",
+                "Brasília",
+                "Concurso"
             ]
         }
     },
     {
         "id": "s10",
-        "title": "Terraria",
-        "description": "Explore, construa e lute no sandbox épico que cativou milhões.",
-        "thumbnailUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg",
+        "title": "Noções de História e Geografia do DF — Aula 10: revisão estratégica",
+        "description": "Formação territorial, biomas e marcos históricos do Distrito Federal.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca5e?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/3K9wLx2Gv1Q",
         "duration": "01:50",
-        "category": "Steam",
+        "category": "Noções de História e Geografia do DF",
         "createdAt": "2024-03-14T11:20:00Z",
         "metadata": {
-            "views": 15000000,
-            "likes": 700000,
-            "author": "Re-Logic",
+            "views": 4357,
+            "likes": 108,
+            "author": "Prof. Geografia DF",
             "tags": [
-                "Sandbox",
-                "Indie",
-                "Steam"
+                "DF",
+                "Geografia",
+                "História"
             ]
         }
     },
     {
         "id": "e1",
-        "title": "Alan Wake 2",
-        "description": "Alan Wake está preso em uma prisão eterna. Uma nova jornada sombria começa no terror psicológico da Remedy.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Plano Distrital de Política para Mulheres — Aula 01: revisão estratégica",
+        "description": "Instrumentos de política para mulheres no DF e enfoque em concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Jp0cOe5nK3U",
         "duration": "01:40",
-        "category": "Epic Store",
+        "category": "Plano Distrital de Política para Mulheres",
         "createdAt": "2024-03-15T10:00:00Z",
         "metadata": {
-            "views": 4000000,
-            "likes": 200000,
-            "author": "Remedy Entertainment",
+            "views": 4530,
+            "likes": 113,
+            "author": "Prof. Políticas públicas",
             "tags": [
-                "Horror",
-                "Mystery",
-                "Action"
+                "Políticas públicas",
+                "DF",
+                "Lei"
             ]
         }
     },
     {
         "id": "e2",
-        "title": "Fortnite Capítulo 5",
-        "description": "O mundo de Fortnite muda novamente. Explore a nova ilha e conheça as novidades cinematográficas.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=80",
+        "title": "Português — Aula 02: revisão estratégica",
+        "description": "Gramática, interpretação de texto e redação oficial alinhadas ao edital.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/2XkP9nJd8bE",
         "duration": "02:20",
-        "category": "Epic Store",
+        "category": "Português",
         "createdAt": "2024-03-16T14:30:00Z",
         "metadata": {
-            "views": 35000000,
-            "likes": 1500000,
-            "author": "Epic Games",
+            "views": 4703,
+            "likes": 117,
+            "author": "Prof. Felipe Luccas",
             "tags": [
-                "Battle Royale",
-                "Fortnite",
-                "Loja"
+                "Gramática",
+                "Interpretação",
+                "Redação"
             ]
         }
     },
     {
         "id": "e3",
-        "title": "Rocket League",
-        "description": "Futebol com carros. Caótico, competitivo e viciante nos trailers oficiais.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Administração Financeira e Orçamentária — Aula 03: revisão estratégica",
+        "description": "Ciclo orçamentário, LRF e receita/despesa pública com mapas mentais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/VxYp8mKqL1U",
         "duration": "01:15",
-        "category": "Epic Store",
+        "category": "Administração Financeira e Orçamentária",
         "createdAt": "2024-03-17T18:00:00Z",
         "metadata": {
-            "views": 12000000,
-            "likes": 500000,
-            "author": "Psyonix",
+            "views": 4876,
+            "likes": 121,
+            "author": "Prof. Orçamento",
             "tags": [
-                "Sports",
-                "Competitive",
-                "Epic"
+                "LRF",
+                "4.320/64",
+                "Orçamento"
             ]
         }
     },
     {
         "id": "e4",
-        "title": "Sifu",
-        "description": "Mestre o Kung Fu em busca de vingança por sua família no trailer de lançamento.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1502472545825-0ad562bc13bd?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Penitenciário — Aula 04: revisão estratégica",
+        "description": "Lei de Execução Penal, regime prisional e direitos do preso.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Kp1mX0bQ4sE",
         "duration": "01:55",
-        "category": "Epic Store",
+        "category": "Direito Penitenciário",
         "createdAt": "2024-03-18T12:00:00Z",
         "metadata": {
-            "views": 3000000,
-            "likes": 120000,
-            "author": "Sloclap",
+            "views": 5049,
+            "likes": 126,
+            "author": "Prof. Execução Penal",
             "tags": [
-                "Action",
-                "Indie",
-                "Kung Fu"
+                "LEP",
+                "Execução",
+                "Polícia penal"
             ]
         }
     },
     {
         "id": "e5",
-        "title": "Total War Warhammer III",
-        "description": "O clímax da trilogia de estratégia de fantasia. Comande impérios massivos.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Processual Penal — Aula 05: revisão estratégica",
+        "description": "Inquérito policial, ação penal, provas e prisões cautelares.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Qw2Lk8pJ3sM",
         "duration": "02:30",
-        "category": "Epic Store",
+        "category": "Direito Processual Penal",
         "createdAt": "2024-03-19T10:30:00Z",
         "metadata": {
-            "views": 5000000,
-            "likes": 250000,
-            "author": "Creative Assembly",
+            "views": 5222,
+            "likes": 130,
+            "author": "Prof. Inquérito",
             "tags": [
-                "Strategy",
-                "Fantasy",
-                "Epic"
+                "CPP",
+                "Processo",
+                "Questões"
             ]
         }
     },
     {
         "id": "e6",
-        "title": "Chivalry 2",
-        "description": "Sinta o peso das espadas no campo de batalha medieval definitivo.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=80",
+        "title": "Noções de Primeiros Socorros — Aula 06: revisão estratégica",
+        "description": "Atendimento inicial, RCP e situações de emergência em ambiente de concurso.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Zp9kLm2Xq8R",
         "duration": "01:40",
-        "category": "Epic Store",
+        "category": "Noções de Primeiros Socorros",
         "createdAt": "2024-03-20T21:00:00Z",
         "metadata": {
-            "views": 2500000,
-            "likes": 90000,
-            "author": "Torn Banner Studios",
+            "views": 5395,
+            "likes": 134,
+            "author": "Instrutor SAMU",
             "tags": [
-                "Medieval",
-                "Multiplayer",
-                "Epic"
+                "Primeiros socorros",
+                "SAMU",
+                "Prática"
             ]
         }
     },
     {
         "id": "e7",
-        "title": "Dead Island 2",
-        "description": "Zumbis em HELL-A. Brutalidade cinematográfica e muito gore no trailer.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1632516643720-e7f5d304f56f?auto=format&fit=crop&w=800&q=80",
+        "title": "Raciocínio Lógico — Aula 07: revisão estratégica",
+        "description": "Estruturas lógicas, conjuntos, probabilidade e interpretação de enunciados.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Lp2mQ9kX4dT",
         "duration": "03:00",
-        "category": "Epic Store",
+        "category": "Raciocínio Lógico",
         "createdAt": "2024-03-21T15:00:00Z",
         "metadata": {
-            "views": 6000000,
-            "likes": 300000,
-            "author": "Deep Silver",
+            "views": 5568,
+            "likes": 139,
+            "author": "Prof. Lógica",
             "tags": [
-                "Zombies",
-                "Gore",
-                "Epic Store"
+                "Lógica",
+                "Matemática básica",
+                "Questões"
             ]
         }
     },
     {
         "id": "e8",
-        "title": "Hitman 3",
-        "description": "O Agente 47 retorna para os contratos mais perigosos de sua vida no trailer de abertura.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=800&q=80",
+        "title": "Criminologia — Aula 08: revisão estratégica",
+        "description": "Fundamentos da criminologia, escolas e política criminal — revisão objetiva para concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Md8kP2qL7sA",
         "duration": "01:50",
-        "category": "Epic Store",
+        "category": "Criminologia",
         "createdAt": "2024-03-22T10:00:00Z",
         "metadata": {
-            "views": 2000000,
-            "likes": 80000,
-            "author": "IO Interactive",
+            "views": 5741,
+            "likes": 143,
+            "author": "Prof. Antônio Celso",
             "tags": [
-                "Stealth",
-                "Action",
-                "Epic"
+                "Teoria",
+                "Revisão",
+                "Concurso"
             ]
         }
     },
     {
         "id": "e9",
-        "title": "Kena Bridge of Spirits",
-        "description": "Recupere o equilíbrio em um mundo deslumbrante habitado por espíritos.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Administrativo — Aula 09: revisão estratégica",
+        "description": "Atos administrativos, poderes da Administração e organização administrativa.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Xp3mQ2kL9sD",
         "duration": "02:15",
-        "category": "Epic Store",
+        "category": "Direito Administrativo",
         "createdAt": "2024-03-23T14:45:00Z",
         "metadata": {
-            "views": 4500000,
-            "likes": 180000,
-            "author": "Ember Lab",
+            "views": 5914,
+            "likes": 147,
+            "author": "Prof. Antonio Daud",
             "tags": [
-                "Indie",
-                "Fantasy",
-                "Epic"
+                "Administração pública",
+                "Lei seca",
+                "Revisão"
             ]
         }
     },
     {
         "id": "e10",
-        "title": "Hades",
-        "description": "Lute para escapar do submundo neste roguelike aclamado pela crítica.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Constitucional — Aula 10: revisão estratégica",
+        "description": "Direitos fundamentais, organização do Estado e controle de constitucionalidade.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Wd2kLm9Qp4X",
         "duration": "01:35",
-        "category": "Epic Store",
+        "category": "Direito Constitucional",
         "createdAt": "2024-03-24T12:00:00Z",
         "metadata": {
-            "views": 7000000,
-            "likes": 350000,
-            "author": "Supergiant Games",
+            "views": 6087,
+            "likes": 152,
+            "author": "Prof. Ricardo Torques",
             "tags": [
-                "Roguelike",
-                "Indie",
-                "Epic"
+                "CF/88",
+                "Direitos fundamentais",
+                "Revisão"
             ]
         }
     },
     {
         "id": "n1",
-        "title": "Stranger Things S5: Trailer Reação BR",
-        "description": "Nervos à flor da pele com o novo trailer da temporada final.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Penal — Aula 01: revisão estratégica",
+        "description": "Teoria do crime, penas e parte especial com foco em bancas policiais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497636576438-8fa13b0e9587?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
         "duration": "05:30",
-        "category": "Netflix",
+        "category": "Direito Penal",
         "createdAt": "2024-03-01T20:00:00Z",
         "metadata": {
-            "views": 800000,
-            "likes": 150000,
-            "author": "Choquei",
+            "views": 6260,
+            "likes": 156,
+            "author": "Prof. Renato Brasileiro",
             "tags": [
-                "Série",
-                "Reação",
-                "Netflix"
+                "CP",
+                "Teoria do delito",
+                "Questões"
             ]
         }
     },
     {
         "id": "n2",
-        "title": "The Witcher: O Destino de Geralt BR",
-        "description": "Recapitulação total das temporadas passadas para fãs brasileiros.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direitos Humanos — Aula 02: revisão estratégica",
+        "description": "Sistemas global e regional de proteção e mecanismos na Constituição Federal.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca5e?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
         "duration": "12:45",
-        "category": "Netflix",
+        "category": "Direitos Humanos",
         "createdAt": "2024-03-02T10:00:00Z",
         "metadata": {
-            "views": 320000,
-            "likes": 65000,
-            "author": "Omelete",
+            "views": 6433,
+            "likes": 160,
+            "author": "Prof. Mariana Chamon",
             "tags": [
-                "Fantasia",
-                "Série",
-                "Netflix"
+                "Tratados",
+                "ONU",
+                "OEA"
             ]
         }
     },
     {
         "id": "n3",
-        "title": "Round 6: O Jogo Continua BR",
-        "description": "Tudo sobre as novas regras da segunda temporada. Preparado?",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Informática — Aula 03: revisão estratégica",
+        "description": "Internet, segurança da informação, hardware e software para concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
         "duration": "08:15",
-        "category": "Netflix",
+        "category": "Informática",
         "createdAt": "2024-03-03T14:30:00Z",
         "metadata": {
-            "views": 950000,
-            "likes": 180000,
-            "author": "Netflix Brasil",
+            "views": 6606,
+            "likes": 165,
+            "author": "Prof. Diego Carvalho",
             "tags": [
-                "Drama",
-                "Survival",
-                "Netflix"
+                "TI",
+                "Noções",
+                "Prática"
             ]
         }
     },
     {
         "id": "n4",
-        "title": "Arcane: A Arte por trás da Voz BR",
-        "description": "Entrevista com os dubladores brasileiros do fenômeno Arcane.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Legislação Aplicada aos Servidores (item 3) — Aula 04: revisão estratégica",
+        "description": "Regime jurídico dos servidores, deveres, direitos e responsabilidades.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
         "duration": "15:20",
-        "category": "Netflix",
+        "category": "Legislação Aplicada aos Servidores (item 3)",
         "createdAt": "2024-03-04T18:00:00Z",
         "metadata": {
-            "views": 150000,
-            "likes": 28000,
-            "author": "Riot Games BR",
+            "views": 6779,
+            "likes": 169,
+            "author": "Equipe Legislação",
             "tags": [
-                "Animação",
-                "Dublagem",
-                "Netflix"
+                "Servidor público",
+                "Lei seca",
+                "DF"
             ]
         }
     },
     {
         "id": "n5",
-        "title": "3%: Retrospectiva da Primeira Original BR",
-        "description": "Como 3% mudou a cara das produções brasileiras na Netflix.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Legislação Especial — Aula 05: revisão estratégica",
+        "description": "Leis especiais mais cobradas em editais de segurança e polícia.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
         "duration": "20:00",
-        "category": "Netflix",
+        "category": "Legislação Especial",
         "createdAt": "2024-03-05T09:30:00Z",
         "metadata": {
-            "views": 85000,
-            "likes": 14000,
-            "author": "Série BR",
+            "views": 6952,
+            "likes": 173,
+            "author": "Equipe Legislação",
             "tags": [
-                "Nacional",
-                "Sci-Fi",
-                "Netflix"
+                "Lei seca",
+                "Edital",
+                "Questões"
             ]
         }
     },
     {
         "id": "n6",
-        "title": "Cobra Kai: A Luta Final BR",
-        "description": "Teorias e spoilers para o encerramento da saga dos dojos.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Lei Orgânica do Distrito Federal — Aula 06: revisão estratégica",
+        "description": "Estrutura do DF, competências e dispositivos essenciais da LODF.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
         "duration": "10:50",
-        "category": "Netflix",
+        "category": "Lei Orgânica do Distrito Federal",
         "createdAt": "2024-03-06T12:00:00Z",
         "metadata": {
-            "views": 210000,
-            "likes": 38000,
-            "author": "Karate BR",
+            "views": 7125,
+            "likes": 178,
+            "author": "Prof. Carlos Mendonça",
             "tags": [
-                "Action",
-                "Martial Arts",
-                "Netflix"
+                "LODF",
+                "Brasília",
+                "Concurso"
             ]
         }
     },
     {
         "id": "n7",
-        "title": "Black Mirror: Novas Tecnologias BR",
-        "description": "Análise dos episódios focados na nossa realidade atual brasileira.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Noções de História e Geografia do DF — Aula 07: revisão estratégica",
+        "description": "Formação territorial, biomas e marcos históricos do Distrito Federal.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
         "duration": "18:20",
-        "category": "Netflix",
+        "category": "Noções de História e Geografia do DF",
         "createdAt": "2024-03-07T15:30:00Z",
         "metadata": {
-            "views": 180000,
-            "likes": 32000,
-            "author": "Tech Mind",
+            "views": 7298,
+            "likes": 182,
+            "author": "Prof. Geografia DF",
             "tags": [
-                "Sci-Fi",
-                "Contemporâneo",
-                "Netflix"
+                "DF",
+                "Geografia",
+                "História"
             ]
         }
     },
     {
         "id": "n8",
-        "title": "One Piece: A Aventura Live-Action BR",
-        "description": "Opinando sobre a fidelidade e o sucesso mundial da série da Netflix.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Plano Distrital de Política para Mulheres — Aula 08: revisão estratégica",
+        "description": "Instrumentos de política para mulheres no DF e enfoque em concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubmarineKittens.mp4",
         "duration": "14:50",
-        "category": "Netflix",
+        "category": "Plano Distrital de Política para Mulheres",
         "createdAt": "2024-03-08T10:00:00Z",
         "metadata": {
-            "views": 450000,
-            "likes": 88000,
-            "author": "Ei Nerd",
+            "views": 7471,
+            "likes": 186,
+            "author": "Prof. Políticas públicas",
             "tags": [
-                "Anime",
-                "Adventure",
-                "Netflix"
+                "Políticas públicas",
+                "DF",
+                "Lei"
             ]
         }
     },
     {
         "id": "n9",
-        "title": "The Crown: O Fim de uma Era BR",
-        "description": "O guia completo da última temporada da monarquia britânica.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Português — Aula 09: revisão estratégica",
+        "description": "Gramática, interpretação de texto e redação oficial alinhadas ao edital.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
         "duration": "22:15",
-        "category": "Netflix",
+        "category": "Português",
         "createdAt": "2024-03-09T14:45:00Z",
         "metadata": {
-            "views": 65000,
-            "likes": 12000,
-            "author": "História BR",
+            "views": 7644,
+            "likes": 191,
+            "author": "Prof. Felipe Luccas",
             "tags": [
-                "Drama",
-                "História",
-                "Netflix"
+                "Gramática",
+                "Interpretação",
+                "Redação"
             ]
         }
     },
     {
         "id": "n10",
-        "title": "Elite: Novos Estudantes BR",
-        "description": "Quem são os novos rostos no drama espanhol de maior sucesso no Brasil.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Administração Financeira e Orçamentária — Aula 10: revisão estratégica",
+        "description": "Ciclo orçamentário, LRF e receita/despesa pública com mapas mentais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
         "duration": "09:30",
-        "category": "Netflix",
+        "category": "Administração Financeira e Orçamentária",
         "createdAt": "2024-03-10T11:00:00Z",
         "metadata": {
-            "views": 150000,
-            "likes": 25000,
-            "author": "Gossip BR",
+            "views": 7817,
+            "likes": 195,
+            "author": "Prof. Orçamento",
             "tags": [
-                "Teens",
-                "Drama",
-                "Netflix"
+                "LRF",
+                "4.320/64",
+                "Orçamento"
             ]
         }
     },
     {
         "id": "p1",
-        "title": "Genshin Impact Natlan",
-        "description": "Descubra Natlan, a nação do Fogo em Teyvat, no trailer oficial cinematográfico.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Penitenciário — Aula 01: revisão estratégica",
+        "description": "Lei de Execução Penal, regime prisional e direitos do preso.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/9LmP2qX4kDs",
         "duration": "04:00",
-        "category": "Play Store",
+        "category": "Direito Penitenciário",
         "createdAt": "2024-03-01T10:00:00Z",
         "metadata": {
-            "views": 15000000,
-            "likes": 900000,
-            "author": "HoYoverse",
+            "views": 7990,
+            "likes": 199,
+            "author": "Prof. Execução Penal",
             "tags": [
-                "Mobile",
-                "Gacha",
-                "Action"
+                "LEP",
+                "Execução",
+                "Polícia penal"
             ]
         }
     },
     {
         "id": "p2",
-        "title": "Free Fire Final Mundial",
-        "description": "Os melhores lances e a emoção da final mundial de Free Fire no trailer de highlights.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Processual Penal — Aula 02: revisão estratégica",
+        "description": "Inquérito policial, ação penal, provas e prisões cautelares.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Jk2Lm9Xp4Qs",
         "duration": "08:00",
-        "category": "Play Store",
+        "category": "Direito Processual Penal",
         "createdAt": "2024-03-02T14:30:00Z",
         "metadata": {
-            "views": 25000000,
-            "likes": 1500000,
-            "author": "Garena",
+            "views": 8163,
+            "likes": 204,
+            "author": "Prof. Inquérito",
             "tags": [
-                "Battle Royale",
-                "Mobile",
-                "Brasil"
+                "CPP",
+                "Processo",
+                "Questões"
             ]
         }
     },
     {
         "id": "p3",
-        "title": "Wild Rift",
-        "description": "LoL no celular com tudo que você conhece e ama no trailer cinematográfico oficial.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Noções de Primeiros Socorros — Aula 03: revisão estratégica",
+        "description": "Atendimento inicial, RCP e situações de emergência em ambiente de concurso.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497636576438-8fa13b0e9587?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Lp9Qk2Xm4Ds",
         "duration": "02:40",
-        "category": "Play Store",
+        "category": "Noções de Primeiros Socorros",
         "createdAt": "2024-03-03T18:00:00Z",
         "metadata": {
-            "views": 10000000,
-            "likes": 400000,
-            "author": "Riot Games",
+            "views": 8336,
+            "likes": 208,
+            "author": "Instrutor SAMU",
             "tags": [
-                "MOBA",
-                "Mobile",
-                "Guia"
+                "Primeiros socorros",
+                "SAMU",
+                "Prática"
             ]
         }
     },
     {
         "id": "p4",
-        "title": "Clash Royale",
-        "description": "Conheça o novo sistema de evoluções e estratégias meta no trailer oficial.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Raciocínio Lógico — Aula 04: revisão estratégica",
+        "description": "Estruturas lógicas, conjuntos, probabilidade e interpretação de enunciados.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca5e?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Qp2Lm9Xk4Ds",
         "duration": "02:15",
-        "category": "Play Store",
+        "category": "Raciocínio Lógico",
         "createdAt": "2024-03-04T12:00:00Z",
         "metadata": {
-            "views": 5000000,
-            "likes": 200000,
-            "author": "Supercell",
+            "views": 8509,
+            "likes": 212,
+            "author": "Prof. Lógica",
             "tags": [
-                "Strategy",
-                "Cards",
-                "Play Store"
+                "Lógica",
+                "Matemática básica",
+                "Questões"
             ]
         }
     },
     {
         "id": "p5",
-        "title": "Call of Duty Mobile",
-        "description": "A experiência COD completa na palma da sua mão no trailer mobile oficial.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Criminologia — Aula 05: revisão estratégica",
+        "description": "Fundamentos da criminologia, escolas e política criminal — revisão objetiva para concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Xp4Lm9Qk2Ds",
         "duration": "01:50",
-        "category": "Play Store",
+        "category": "Criminologia",
         "createdAt": "2024-03-05T10:30:00Z",
         "metadata": {
-            "views": 8000000,
-            "likes": 350000,
-            "author": "Activision",
+            "views": 8682,
+            "likes": 217,
+            "author": "Prof. Antônio Celso",
             "tags": [
-                "FPS",
-                "Shooter",
-                "Action"
+                "Teoria",
+                "Revisão",
+                "Concurso"
             ]
         }
     },
     {
         "id": "p6",
-        "title": "Roblox",
-        "description": "Infinitas possibilidades e mundos para você explorar no trailer de experiências.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Administrativo — Aula 06: revisão estratégica",
+        "description": "Atos administrativos, poderes da Administração e organização administrativa.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Kp9Lm2Xq4Ds",
         "duration": "01:30",
-        "category": "Play Store",
+        "category": "Direito Administrativo",
         "createdAt": "2024-03-06T21:00:00Z",
         "metadata": {
-            "views": 12000000,
-            "likes": 600000,
-            "author": "Roblox",
+            "views": 8855,
+            "likes": 221,
+            "author": "Prof. Antonio Daud",
             "tags": [
-                "Sandbox",
-                "Indie",
-                "Social"
+                "Administração pública",
+                "Lei seca",
+                "Revisão"
             ]
         }
     },
     {
         "id": "p7",
-        "title": "Among Us",
-        "description": "Descubra quem é o impostor nos novos mapas espaciais no trailer oficial oficial.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Constitucional — Aula 07: revisão estratégica",
+        "description": "Direitos fundamentais, organização do Estado e controle de constitucionalidade.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Mp2Lk9Xq4Ds",
         "duration": "01:10",
-        "category": "Play Store",
+        "category": "Direito Constitucional",
         "createdAt": "2024-03-07T15:00:00Z",
         "metadata": {
-            "views": 15000000,
-            "likes": 800000,
-            "author": "Innersloth",
+            "views": 9028,
+            "likes": 225,
+            "author": "Prof. Ricardo Torques",
             "tags": [
-                "Indie",
-                "Social",
-                "Play Store"
+                "CF/88",
+                "Direitos fundamentais",
+                "Revisão"
             ]
         }
     },
     {
         "id": "p8",
-        "title": "PUBG Mobile",
-        "description": "O clássico battle royale agora otimizado para mobile no trailer de ação.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Penal — Aula 08: revisão estratégica",
+        "description": "Teoria do crime, penas e parte especial com foco em bancas policiais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Dp9Lm2Xq4Ks",
         "duration": "02:20",
-        "category": "Play Store",
+        "category": "Direito Penal",
         "createdAt": "2024-03-08T10:00:00Z",
         "metadata": {
-            "views": 20000000,
-            "likes": 1000000,
-            "author": "Krafton",
+            "views": 9201,
+            "likes": 230,
+            "author": "Prof. Renato Brasileiro",
             "tags": [
-                "Battle Royale",
-                "Action",
-                "Mobile"
+                "CP",
+                "Teoria do delito",
+                "Questões"
             ]
         }
     },
     {
         "id": "p9",
-        "title": "Mobile Legends",
-        "description": "Domine o campo de batalha com heróis únicos e poderosos no trailer oficial.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Direitos Humanos — Aula 09: revisão estratégica",
+        "description": "Sistemas global e regional de proteção e mecanismos na Constituição Federal.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Sp2Lm9Xq4Ds",
         "duration": "01:55",
-        "category": "Play Store",
+        "category": "Direitos Humanos",
         "createdAt": "2024-03-09T14:45:00Z",
         "metadata": {
-            "views": 5000000,
-            "likes": 250000,
-            "author": "Moonton",
+            "views": 9374,
+            "likes": 234,
+            "author": "Prof. Mariana Chamon",
             "tags": [
-                "MOBA",
-                "Mobile",
-                "Action"
+                "Tratados",
+                "ONU",
+                "OEA"
             ]
         }
     },
     {
         "id": "p10",
-        "title": "Minecraft Pocket Edition",
-        "description": "Crie, construa e explore o mundo de Minecraft no celular no trailer de mundos infinitos.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80",
+        "title": "Informática — Aula 10: revisão estratégica",
+        "description": "Internet, segurança da informação, hardware e software para concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://www.youtube.com/embed/Yp9Lm2Xq4Ds",
         "duration": "02:10",
-        "category": "Play Store",
+        "category": "Informática",
         "createdAt": "2024-03-10T12:00:00Z",
         "metadata": {
-            "views": 40000000,
-            "likes": 2000000,
-            "author": "Mojang",
+            "views": 9547,
+            "likes": 238,
+            "author": "Prof. Diego Carvalho",
             "tags": [
-                "Sandbox",
-                "Survival",
-                "Mobile"
+                "TI",
+                "Noções",
+                "Prática"
             ]
         }
     },
     {
         "id": "d1",
-        "title": "Design System BR: Do Zero ao Figma",
-        "description": "Como criar uma biblioteca de componentes escalável e moderna.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Legislação Aplicada aos Servidores (item 3) — Aula 01: revisão estratégica",
+        "description": "Regime jurídico dos servidores, deveres, direitos e responsabilidades.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
         "duration": "45:00",
-        "category": "Design",
+        "category": "Legislação Aplicada aos Servidores (item 3)",
         "createdAt": "2024-03-01T10:00:00Z",
         "metadata": {
-            "views": 25000,
-            "likes": 5000,
-            "author": "Chief of Design",
+            "views": 9720,
+            "likes": 243,
+            "author": "Equipe Legislação",
             "tags": [
-                "Figma",
-                "UI",
-                "Processo"
+                "Servidor público",
+                "Lei seca",
+                "DF"
             ]
         }
     },
     {
         "id": "d2",
-        "title": "Logo Design: Marca Brasileira de Café",
-        "description": "Processo criativo completo, desde o briefing até a apresentação final.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        "title": "Legislação Especial — Aula 02: revisão estratégica",
+        "description": "Leis especiais mais cobradas em editais de segurança e polícia.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
         "duration": "18:30",
-        "category": "Design",
+        "category": "Legislação Especial",
         "createdAt": "2024-03-02T14:30:00Z",
         "metadata": {
-            "views": 15000,
-            "likes": 3200,
-            "author": "Marcelo Kimura",
+            "views": 9893,
+            "likes": 247,
+            "author": "Equipe Legislação",
             "tags": [
-                "Branding",
-                "Logo",
-                "Design"
+                "Lei seca",
+                "Edital",
+                "Questões"
             ]
         }
     },
     {
         "id": "d3",
-        "title": "UX Research: Métodos em Apps BR",
-        "description": "Como entender as necessidades do usuário brasileiro em produtos digitais.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Lei Orgânica do Distrito Federal — Aula 03: revisão estratégica",
+        "description": "Estrutura do DF, competências e dispositivos essenciais da LODF.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
         "duration": "24:15",
-        "category": "Design",
+        "category": "Lei Orgânica do Distrito Federal",
         "createdAt": "2024-03-03T18:00:00Z",
         "metadata": {
-            "views": 12000,
-            "likes": 2800,
-            "author": "Design Team",
+            "views": 10066,
+            "likes": 251,
+            "author": "Prof. Carlos Mendonça",
             "tags": [
-                "UX",
-                "Research",
-                "Produto"
+                "LODF",
+                "Brasília",
+                "Concurso"
             ]
         }
     },
     {
         "id": "d4",
-        "title": "Tipografia: Escolhendo Fontes BR",
-        "description": "Guia prático para legibilidade e personalidade em layouts brasileiros.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Noções de História e Geografia do DF — Aula 04: revisão estratégica",
+        "description": "Formação territorial, biomas e marcos históricos do Distrito Federal.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
         "duration": "14:50",
-        "category": "Design",
+        "category": "Noções de História e Geografia do DF",
         "createdAt": "2024-03-04T12:00:00Z",
         "metadata": {
-            "views": 18000,
-            "likes": 4100,
-            "author": "Tipocracia",
+            "views": 10239,
+            "likes": 255,
+            "author": "Prof. Geografia DF",
             "tags": [
-                "Typo",
-                "Layout",
-                "Design"
+                "DF",
+                "Geografia",
+                "História"
             ]
         }
     },
     {
         "id": "d5",
-        "title": "Animação 2D: Motion Design Brasil",
-        "description": "Criando micro-interações incríveis para vídeos e interfaces.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Plano Distrital de Política para Mulheres — Aula 05: revisão estratégica",
+        "description": "Instrumentos de política para mulheres no DF e enfoque em concursos.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497636576438-8fa13b0e9587?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
         "duration": "32:00",
-        "category": "Design",
+        "category": "Plano Distrital de Política para Mulheres",
         "createdAt": "2024-03-05T10:30:00Z",
         "metadata": {
-            "views": 22000,
-            "likes": 5600,
-            "author": "Motion Master",
+            "views": 10412,
+            "likes": 260,
+            "author": "Prof. Políticas públicas",
             "tags": [
-                "Motion",
-                "After Effects",
-                "2D"
+                "Políticas públicas",
+                "DF",
+                "Lei"
             ]
         }
     },
     {
         "id": "d6",
-        "title": "Design Editorial: Revistas Brasileiras",
-        "description": "Explorando a herança visual do design impresso nacional.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Português — Aula 06: revisão estratégica",
+        "description": "Gramática, interpretação de texto e redação oficial alinhadas ao edital.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1450101499163-c8848c66ca5e?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
         "duration": "28:10",
-        "category": "Design",
+        "category": "Português",
         "createdAt": "2024-03-06T21:00:00Z",
         "metadata": {
-            "views": 9000,
-            "likes": 1800,
-            "author": "História Visual",
+            "views": 10585,
+            "likes": 264,
+            "author": "Prof. Felipe Luccas",
             "tags": [
-                "Editorial",
-                "Print",
-                "Cultura"
+                "Gramática",
+                "Interpretação",
+                "Redação"
             ]
         }
     },
     {
         "id": "d7",
-        "title": "Fotografia Noturna: Guia Brasil",
-        "description": "Técnicas avançadas para capturar São Paulo à noite com DSLR e Mobile.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+        "title": "Administração Financeira e Orçamentária — Aula 07: revisão estratégica",
+        "description": "Ciclo orçamentário, LRF e receita/despesa pública com mapas mentais.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
         "duration": "14:40",
-        "category": "Design",
+        "category": "Administração Financeira e Orçamentária",
         "createdAt": "2024-03-07T15:00:00Z",
         "metadata": {
-            "views": 32000,
-            "likes": 7500,
-            "author": "Foto BR",
+            "views": 10758,
+            "likes": 268,
+            "author": "Prof. Orçamento",
             "tags": [
-                "Foto",
-                "Cidades",
-                "Night"
+                "LRF",
+                "4.320/64",
+                "Orçamento"
             ]
         }
     },
     {
         "id": "d8",
-        "title": "Arquitetura Minimalista Brasileira",
-        "description": "O legado de Niemeyer e a modernidade nos espaços residenciais atuais.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Penitenciário — Aula 08: revisão estratégica",
+        "description": "Lei de Execução Penal, regime prisional e direitos do preso.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubmarineKittens.mp4",
         "duration": "22:15",
-        "category": "Design",
+        "category": "Direito Penitenciário",
         "createdAt": "2024-03-08T10:00:00Z",
         "metadata": {
-            "views": 45000,
-            "likes": 9200,
-            "author": "Minimalismo",
+            "views": 10931,
+            "likes": 273,
+            "author": "Prof. Execução Penal",
             "tags": [
-                "Arch",
-                "Design",
-                "Brasil"
+                "LEP",
+                "Execução",
+                "Polícia penal"
             ]
         }
     },
     {
         "id": "d9",
-        "title": "Design de Produto: Startups BR",
-        "description": "Como o design impulsionou o crescimento de gigantes do mercado nacional.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=800&q=80",
+        "title": "Direito Processual Penal — Aula 09: revisão estratégica",
+        "description": "Inquérito policial, ação penal, provas e prisões cautelares.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
         "duration": "19:30",
-        "category": "Design",
+        "category": "Direito Processual Penal",
         "createdAt": "2024-03-09T14:45:00Z",
         "metadata": {
-            "views": 18000,
-            "likes": 3800,
-            "author": "Product Design BR",
+            "views": 11104,
+            "likes": 277,
+            "author": "Prof. Inquérito",
             "tags": [
-                "Business",
-                "Product",
-                "Design"
+                "CPP",
+                "Processo",
+                "Questões"
             ]
         }
     },
     {
         "id": "d10",
-        "title": "3D Modeling: Personagens BR",
-        "description": "Modelagem avançada no Blender com workflow focado em renderização realista.",
-        "thumbnailUrl": "https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=800&q=80",
+        "title": "Noções de Primeiros Socorros — Aula 10: revisão estratégica",
+        "description": "Atendimento inicial, RCP e situações de emergência em ambiente de concurso.",
+        "thumbnailUrl": "https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=80",
         "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
         "duration": "55:00",
-        "category": "Design",
+        "category": "Noções de Primeiros Socorros",
         "createdAt": "2024-03-10T12:00:00Z",
         "metadata": {
-            "views": 28000,
-            "likes": 6500,
-            "author": "3D Brasil",
+            "views": 11277,
+            "likes": 281,
+            "author": "Instrutor SAMU",
             "tags": [
-                "3D",
-                "Blender",
-                "Art"
+                "Primeiros socorros",
+                "SAMU",
+                "Prática"
             ]
         }
     }

@@ -43,13 +43,6 @@ const Header = ({ currentPath, onNavigate }: HeaderProps) => {
                         {currentPath === 'biblioteca' && <span className="nav-indicator" />}
                     </button>
                     <button
-                        className={`nav-item ${currentPath === 'shorts' ? 'active' : ''}`}
-                        onClick={() => onNavigate('shorts')}
-                    >
-                        Shorts
-                        {currentPath === 'shorts' && <span className="nav-indicator" />}
-                    </button>
-                    <button
                         className={`nav-item ${currentPath === 'configuracoes' ? 'active' : ''}`}
                         onClick={() => onNavigate('configuracoes')}
                     >
